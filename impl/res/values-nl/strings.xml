@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Overschakelen naar camera aan voorzijde"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Hoge kwaliteit uitzetten"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Hoge kwaliteit aanzetten"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modus voor hoge kwaliteit"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"In de modus voor hoge kwaliteit staan voedingsoptimalisaties uit om de kwaliteit van de webcam te verbeteren. Als je deze modus gebruikt, kan het energieverbruik flink stijgen. Hierdoor kan het apparaat heet worden."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"WAARSCHUWING:"</u></b>" Langdurig gebruik bij hoge temperaturen kan een negatief effect hebben op de batterijconditie van dit apparaat op de lange termijn."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Niet meer tonen"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Bevestigen"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Hoge kwaliteit aanzetten"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"In de modus voor hoge kwaliteit staat energie-optimalisatie uit om de kwaliteit van de webcam te verbeteren. Als je deze modus gebruikt, kan het energieverbruik flink stijgen. Hierdoor kan het apparaat heet worden.\n\n"<b>"Waarschuwing:"</b>" Langdurig gebruik bij hoge temperaturen kan een negatief effect hebben op de batterijconditie van dit apparaat op de lange termijn."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Niet meer tonen"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aanzetten"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Annuleren"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Camera aan achterkant"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Camera aan voorzijde"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standaardcamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Andere camera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Onbekende camera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Beschikbare cameraopties"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

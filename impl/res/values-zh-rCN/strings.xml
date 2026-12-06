@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"切换到前置摄像头"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"关闭“高画质”功能"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"开启“高画质”功能"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"高画质模式"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"为了提升摄像头画质，高画质模式会停用电源优化功能。使用此模式可能会大幅消耗电量，进而导致设备发热。"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"警告："</u></b>"长时间在高温下使用可能会对此设备的长期电池健康度造成不利影响。"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"不再显示"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"确认"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"启用高画质模式"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"为了提升摄像头画质，开启高画质模式时会停用电源优化功能。使用此模式可能会大幅消耗电量，进而导致设备发热。\n\n"<b>"警告："</b>"长时间在高温下使用可能会对此设备的长期电池健康度造成不利影响。"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"不再显示"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"启用"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"取消"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"后置摄像头"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"前置摄像头"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"标准摄像头"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"其他摄像头"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"未知摄像头"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"可用摄像头选项"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Bytt til frontkameraet"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Slå av høy kvalitet"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Slå på høy kvalitet"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modus for høy kvalitet"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Modus for høy kvalitet slår av optimalisering av strømforbruket for å forbedre kvaliteten for webkameraet. Denne modusen kan føre til at kameraet bruker mye strøm, noe som kan varme opp enheten."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ADVARSEL:"</u></b>" Langvarig bruk ved høy temperatur kan ha negativ effekt på batteritilstanden til enheten på lang sikt."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Ikke vis igjen"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Bekreft"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Slå på høy kvalitet"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Høy kvalitet slår av strømoptimalisering for å forbedre kvaliteten på webkameraet. Denne modusen kan føre til høyt strømforbruk, noe som kan varme opp enheten.\n\n"<b>"Advarsel:"</b>" Langvarig bruk ved høy temperatur kan ha negativ effekt på batteritilstanden til enheten på lang sikt."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Ikke vis dette igjen"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aktiver"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Avbryt"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Baksidekamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Frontkamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standardkamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Annet kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Ukjent kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Tilgjengelige kameraalternativer"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

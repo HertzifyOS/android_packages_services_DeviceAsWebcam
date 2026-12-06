@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"מעבר למצלמה הקדמית"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"השבתת האיכות הגבוהה"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"הפעלת האיכות הגבוהה"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"מצב איכות גבוהה"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"\'מצב איכות גבוהה\' משבית את אופטימיזציית השימוש בחשמל כדי לשפר את איכות מצלמת האינטרנט. שימוש במצב הזה עלול לגרום לצריכת חשמל משמעותית שיכולה לחמם את המכשיר."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"אזהרה:"</u></b>" שימוש ממושך בטמפרטורות גבוהות עשוי להשפיע לרעה על תקינות הסוללה של המכשיר הזה בטווח הארוך."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"לא להציג את זה שוב"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"אישור"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"הפעלת איכות גבוהה"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"במצב איכות גבוהה, האופטימיזציה של צריכת בחשמל מושבתת כדי לשפר את איכות מצלמת האינטרנט. שימוש במצב הזה עלול לגרום לצריכת חשמל מוגברת שיכולה לחמם את המכשיר.\n\n"<b>"אזהרה:"</b>" שימוש ממושך בטמפרטורות גבוהות עלול לפגוע בתקינות הסוללה של המכשיר הזה בטווח הארוך."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"לא להציג את זה שוב"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"הפעלה"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"ביטול"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"מצלמה אחורית"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"מצלמה קדמית"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"מצלמה רגילה"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"מצלמה אחרת"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"מצלמה לא ידועה"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"אפשרויות המצלמה הזמינות"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

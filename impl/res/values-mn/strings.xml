@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Урд талын камер луу сэлгэх"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Өндөр чанартай горимыг унтраах"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Өндөр чанартай горимыг асаах"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Өндөр чанартай горим"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Өндөр чанартай горим нь вебкамерын чанарыг сайжруулахын тулд эрчим хүчний оновчлолыг идэвхгүй болгодог. Энэ горимыг ашиглах нь төхөөрөмжийг халааж болох их хэмжээний эрчим хүчний зарцуулалт үүсгэж болно."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"САНУУЛГА:"</u></b>" Өндөр температурт урт хугацаагаар ашиглах нь энэ төхөөрөмжийн батарейн барилтад урт хугацааны сөрөг нөлөө үзүүлж болно."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Дахиж бүү харуул"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Хүлээн зөвшөөрөх"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Өндөр чанартай сонголтыг идэвхжүүлэх"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Вебкамерын чанарыг сайжруулахын тулд \"Өндөр чанартай\" горим нь тэжээлийн оновчлолыг идэвхгүй болгодог. Энэ горимыг ашиглах нь тэжээлийг ихээр зарцуулж болзошгүй бөгөөд энэ нь төхөөрөмжийг халааж болно.\n\n"<b>"Анхааруулга:"</b>" Өндөр хэмд удаан хугацаагаар ашиглах нь төхөөрөмжийн цэнэг барилтад сөргөөр нөлөөлж болно."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Дахиж бүү харуул"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Идэвхжүүлэх"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Цуцлах"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Арын камер"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Урд талын камер"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Стандарт камер"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Бусад камер"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Тодорхойгүй камер"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Камерын боломжтой сонголтууд"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Beralih kepada kamera depan"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Matikan Kualiti Tinggi"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Hidupkan Kualiti Tinggi"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Mod Berkualiti Tinggi"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Mod Berkualiti Tinggi melumpuhkan pengoptimuman kuasa untuk meningkatkan kualiti kamera web. Penggunaan mod ini boleh menyebabkan penggunaan kuasa yang banyak yang boleh mengakibatkan peranti menjadi panas."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"AMARAN:"</u></b>" Penggunaan yang berpanjangan pada suhu yang tinggi boleh memberikan kesan yang buruk terhadap kesihatan jangka panjang bateri bagi peranti ini."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Jangan tunjukkan lagi"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Perakui"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Dayakan Kualiti Tinggi"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Kualiti tinggi melumpuhkan pengoptimuman kuasa untuk meningkatkan kualiti kamera web. Penggunaan mod ini boleh menyebabkan penggunaan kuasa yang banyak yang boleh mengakibatkan peranti menjadi panas.\n\n"<b>"Amaran:"</b>" Penggunaan yang berpanjangan pada suhu yang tinggi boleh memberikan kesan yang buruk terhadap kesihatan jangka panjang bateri peranti ini."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Jangan tunjukkan lagi"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Dayakan"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Batal"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Kamera belakang"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Kamera depan"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Kamera standard"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Kamera lain"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Kamera tidak diketahui"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Pilihan kamera tersedia"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

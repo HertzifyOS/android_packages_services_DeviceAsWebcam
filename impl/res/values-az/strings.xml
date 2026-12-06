@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Ön kameraya keçin"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Yüksək keyfiyyəti söndürün"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Yüksək keyfiyyəti yandırın"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Yüksək keyfiyyət rejimi"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Yüksək keyfiyyət rejimi veb-kamera keyfiyyətini yaxşılaşdırmaq üçün enerji optimallaşdırmalarını deaktiv edir. Bu rejimdən istifadə cihazın isinməsinə səbəb ola biləcək ciddi enerji istehlakına səbəb ola bilər."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"XƏBƏRDARLIQ:"</u></b>" Yüksək temperaturda uzun müddət istifadə etmək bu cihazın uzunmüddətli batareya tutumuna mənfi təsir edə bilər."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Təkrar göstərməyin"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Qəbul edin"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Yüksək keyfiyyəti aktiv edin"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Yüksək keyfiyyət veb-kamera keyfiyyətini yaxşılaşdırmaq üçün enerji optimallaşdırmasını deaktiv edir. Bu rejimdən istifadə cihazın isinməsinə səbəb ola biləcək ciddi enerji istehlakına səbəb ola bilər.\n\n"<b>"Xəbərdarlıq:"</b>" Yüksək temperaturda uzun müddət istifadə etmək bu cihazın uzunmüddətli batareya tutumuna mənfi təsir edə bilər."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Yenidən göstərməyin"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aktiv edin"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Ləğv edin"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Arxa kamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Ön kamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standart kamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Digər kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Naməlum kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Əlçatan kamera seçimləri"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

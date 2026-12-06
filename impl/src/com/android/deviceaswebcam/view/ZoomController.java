@@ -53,6 +53,10 @@ public class ZoomController extends FrameLayout {
      * Zoom UI seek bar mode.
      */
     public static final int ZOOM_UI_SEEK_BAR_MODE = 1;
+
+    private static final int SELECTED_BUTTON_LOW = 0;
+    private static final int SELECTED_BUTTON_MIDDLE = 1;
+    private static final int SELECTED_BUTTON_HIGH = 2;
     /**
      * The max zoom progress of the controller.
      */
@@ -309,42 +313,111 @@ public class ZoomController extends FrameLayout {
      *       value options will become [smallest zoom ratio value, new zoom ratio value]
      */
     private void updateToggleOptionValues() {
+        int selectedToggleButton;
+
         if (mToggleOptionCount == 3) {
-            mToggleOptionMiddle.setText(convertZoomRatioToString(mCurrentMiddleStickyZoomRatio));
             if (mCurrentZoomRatio < (mDefaultMiddleStickyZoomRatio - 0.05f)) {
-                setSelectedZoomToggleOption(0);
+                selectedToggleButton = SELECTED_BUTTON_LOW;
                 mCurrentLowStickyZoomRatio = mCurrentZoomRatio;
                 mCurrentMiddleStickyZoomRatio = mDefaultMiddleStickyZoomRatio;
                 mCurrentHighStickyZoomRatio = mDefaultHighStickyZoomRatio;
             } else if (mCurrentZoomRatio >= (mDefaultMiddleStickyZoomRatio - 0.05f)
                     && mCurrentZoomRatio < (mDefaultHighStickyZoomRatio - 0.05f)) {
-                setSelectedZoomToggleOption(1);
+                selectedToggleButton = SELECTED_BUTTON_MIDDLE;
                 mCurrentLowStickyZoomRatio = roundZoomRatio(mMinZoomRatio);
                 mCurrentMiddleStickyZoomRatio = mCurrentZoomRatio;
                 mCurrentHighStickyZoomRatio = mDefaultHighStickyZoomRatio;
             } else {
-                setSelectedZoomToggleOption(2);
+                selectedToggleButton = SELECTED_BUTTON_HIGH;
                 mCurrentLowStickyZoomRatio = roundZoomRatio(mMinZoomRatio);
                 mCurrentMiddleStickyZoomRatio = mDefaultMiddleStickyZoomRatio;
                 mCurrentHighStickyZoomRatio = mCurrentZoomRatio;
             }
-            mToggleOptionLow.setText(convertZoomRatioToString(mCurrentLowStickyZoomRatio));
-            mToggleOptionMiddle.setText(convertZoomRatioToString(mCurrentMiddleStickyZoomRatio));
-            mToggleOptionHigh.setText(convertZoomRatioToString(mCurrentHighStickyZoomRatio));
         } else {
-            mToggleOptionLow.setText(convertZoomRatioToString(mCurrentLowStickyZoomRatio));
             if (mCurrentZoomRatio < (mDefaultHighStickyZoomRatio - 0.05f)) {
-                setSelectedZoomToggleOption(0);
+                selectedToggleButton = SELECTED_BUTTON_LOW;
                 mCurrentLowStickyZoomRatio = mCurrentZoomRatio;
                 mCurrentHighStickyZoomRatio = mDefaultHighStickyZoomRatio;
             } else {
-                setSelectedZoomToggleOption(2);
+                selectedToggleButton = SELECTED_BUTTON_HIGH;
                 mCurrentLowStickyZoomRatio = mDefaultLowStickyZoomRatio;
                 mCurrentHighStickyZoomRatio = mCurrentZoomRatio;
             }
-            mToggleOptionLow.setText(convertZoomRatioToString(mCurrentLowStickyZoomRatio));
-            mToggleOptionHigh.setText(convertZoomRatioToString(mCurrentHighStickyZoomRatio));
         }
+        setSelectedZoomToggleOption(selectedToggleButton);
+
+        updateToggleOptionTextView(
+                mToggleOptionLow,
+                mCurrentLowStickyZoomRatio,
+                selectedToggleButton == SELECTED_BUTTON_LOW);
+        updateToggleOptionTextView(
+                mToggleOptionHigh,
+                mCurrentHighStickyZoomRatio,
+                selectedToggleButton == SELECTED_BUTTON_HIGH);
+
+        if (mToggleOptionCount == 3) {
+            updateToggleOptionTextView(
+                    mToggleOptionMiddle,
+                    mCurrentMiddleStickyZoomRatio,
+                    selectedToggleButton == SELECTED_BUTTON_MIDDLE);
+        }
+    }
+
+    private void updateToggleOptionTextView(
+            TextView textView, float zoomRatio, boolean isSelected) {
+        int textColor =
+                isSelected
+                        ? mContext.getColor(R.color.zoom_ui_selected_toggle_bar_text_color)
+                        : mContext.getColor(R.color.zoom_ui_unselected_toggle_bar_text_color);
+
+        textView.setTextColor(textColor);
+        setTextViewTypography(textView, isSelected);
+
+        String zoomRatioString = convertZoomRatioToString(zoomRatio);
+        String suffix =
+                isSelected ? mContext.getString(R.string.zoom_toggle_multiplication_symbol) : "";
+
+        String toggleOptionText = doesTextFitInToggleOption(textView, zoomRatioString + suffix) ?
+                zoomRatioString + suffix : zoomRatioString;
+
+        textView.setText(toggleOptionText);
+    }
+
+    private boolean doesTextFitInToggleOption(TextView textView, String text) {
+        float availableWidthPx = textView.getWidth();
+        if (availableWidthPx <= 0) {
+            availableWidthPx =
+                    mContext.getResources().getDimension(R.dimen.zoom_ui_toggle_btn_size);
+        }
+
+        float measuredWidth = textView.getPaint().measureText(text);
+        return measuredWidth <= availableWidthPx;
+    }
+
+    private void setTextViewTypography(TextView textView, boolean isSelected) {
+        float textSizePx =
+                mContext.getResources()
+                        .getDimension(
+                                isSelected
+                                        ? R.dimen.zoom_ui_toggle_btn_text_size
+                                        : R.dimen.zoom_ui_toggle_btn_text_size_unselected);
+        float maxTextSizePx =
+                mContext.getResources().getDimension(R.dimen.zoom_ui_toggle_btn_text_size_max);
+        textSizePx = Math.min(textSizePx, maxTextSizePx);
+        int lineHeightPx =
+                mContext.getResources()
+                        .getDimensionPixelSize(
+                                isSelected
+                                        ? R.dimen.zoom_ui_toggle_options_line_height
+                                        : R.dimen.zoom_ui_toggle_options_line_height_unselected);
+        float letterSpacing = isSelected ? 0.009f : 0.007f;
+        int weight = isSelected ? 600 : 500;
+
+        textView.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, textSizePx);
+        textView.setLineHeight(lineHeightPx);
+        textView.setLetterSpacing(letterSpacing);
+        textView.setTypeface(
+                android.graphics.Typeface.create(android.graphics.Typeface.DEFAULT, weight, false));
     }
 
     /**
@@ -447,9 +520,16 @@ public class ZoomController extends FrameLayout {
      * RoundingMode.HALF_UP to one decimal digit.
      */
     static String convertZoomRatioToString(float zoomRatio) {
-        DecimalFormat zoomRatioDf = new DecimalFormat("0.0");
-        zoomRatioDf.setRoundingMode(RoundingMode.HALF_UP);
-        return zoomRatioDf.format(roundZoomRatio(zoomRatio));
+        String zoomRatioString = Float.toString(roundZoomRatio(zoomRatio));
+        if (zoomRatioString.endsWith(".0")) {
+            // Convert 1.0 to 1, 2.0 to 2, etc.
+            zoomRatioString = zoomRatioString.substring(0, zoomRatioString.length() - 2);
+        }
+        if (zoomRatioString.startsWith("0.")) {
+            // remove leading 0s. i.e. "0.5" -> ".5"
+            zoomRatioString = zoomRatioString.substring(1);
+        }
+        return zoomRatioString;
     }
 
     /**
@@ -562,23 +642,15 @@ public class ZoomController extends FrameLayout {
         String stateDesc = mContext.getString(R.string.zoom_ratio_button_current_description);
         LayoutParams lp = (LayoutParams) mToggleButtonSelected.getLayoutParams();
         switch (optionIndex) {
-            case 0 -> {
-                lp.leftMargin = getResources().getDimensionPixelSize(
-                        R.dimen.zoom_ui_toggle_padding);
-                lp.rightMargin = 0;
+            case SELECTED_BUTTON_LOW -> {
                 lp.gravity = Gravity.CENTER_VERTICAL | Gravity.LEFT;
                 mToggleOptionLow.setStateDescription(stateDesc);
             }
-            case 1 -> {
-                lp.leftMargin = 0;
-                lp.rightMargin = 0;
+            case SELECTED_BUTTON_MIDDLE -> {
                 lp.gravity = Gravity.CENTER_VERTICAL | Gravity.CENTER_HORIZONTAL;
                 mToggleOptionMiddle.setStateDescription(stateDesc);
             }
-            case 2 -> {
-                lp.leftMargin = 0;
-                lp.rightMargin = getResources().getDimensionPixelSize(
-                        R.dimen.zoom_ui_toggle_padding);
+            case SELECTED_BUTTON_HIGH -> {
                 lp.gravity = Gravity.CENTER_VERTICAL | Gravity.RIGHT;
                 mToggleOptionHigh.setStateDescription(stateDesc);
             }

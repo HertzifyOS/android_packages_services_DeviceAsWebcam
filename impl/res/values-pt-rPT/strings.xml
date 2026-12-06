@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Mudar para câmara frontal"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Desative a qualidade Excelente"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Ative a qualidade Excelente"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modo de alta qualidade"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"O Modo de alta qualidade desativa as otimizações de energia para melhorar a qualidade da câmara Web. A utilização deste modo pode provocar um consumo de energia significativo que pode aquecer o dispositivo."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"AVISO:"</u></b>" A utilização prolongada a temperaturas elevadas pode ter um efeito adverso no estado da bateria a longo prazo deste dispositivo."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Não mostrar novamente"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Confirmar"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Ativar alta qualidade"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"A alta qualidade desativa a otimização de energia para melhorar a qualidade da câmara Web. A utilização deste modo pode provocar um consumo de energia significativo que pode aquecer o dispositivo.\n\n"<b>"Aviso:"</b>" a utilização prolongada a temperaturas elevadas pode ter um efeito adverso no estado da bateria a longo prazo deste dispositivo."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Não mostrar novamente"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Ativar"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Cancelar"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Câmara traseira"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Câmara frontal"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Câmara padrão"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Outra câmara"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Câmara desconhecida"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Opções da câmara disponíveis"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Pārslēgt uz priekšējo kameru"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Izslēgt augstas kvalitātes režīmu"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Ieslēgt augstas kvalitātes režīmu"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Augstas kvalitātes režīms"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Augstas kvalitātes režīmā tiek atspējota enerģijas optimizācija, lai uzlabotu tīmekļa kameras kvalitāti. Izmantojot šo režīmu, var tikt intensīvāk patērēta enerģija, tāpēc ierīce var uzkarst."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"BRĪDINĀJUMS!"</u></b>" Ilgstoša izmantošana lielā temperatūrā var negatīvi ietekmēt šīs ierīces akumulatora stāvokli ilgtermiņā."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Vairs nerādīt"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Apliecināt"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Iespējot augstas kvalitātes vienumu atskaņošanu"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Augstas kvalitātes režīmā tiek atspējota enerģijas optimizācija, lai uzlabotu tīmekļa kameras kvalitāti. Izmantojot šo režīmu, var tikt intensīvāk patērēta enerģija, tāpēc ierīce var uzkarst.\n\n"<b>"Brīdinājums!"</b>" Ilgstoša izmantošana lielā temperatūrā var negatīvi ietekmēt šīs ierīces akumulatora stāvokli ilgtermiņā."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Vairs nerādīt"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Iespējot"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Atcelt"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Aizmugures kamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Priekšējā kamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standarta kamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Cita kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Nezināma kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Pieejamās kameras"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

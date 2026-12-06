@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Zu Frontkamera wechseln"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Hohe Qualität deaktivieren"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Hohe Qualität aktivieren"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modus „Hohe Qualität“"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Durch den Modus für hohe Qualität werden Optimierungen des Stromverbrauchs deaktiviert, um die Webcamqualität zu verbessern. Der Modus kann deshalb zu erhöhtem Stromverbrauch und dadurch zu einer stärkeren Erwärmung des Geräts führen."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"WARNUNG"</u></b>": Eine längere Nutzung bei erhöhten Temperaturen kann sich negativ auf den langfristigen Akkuzustand dieses Geräts auswirken."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Nicht mehr anzeigen"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Bestätigen"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Hohe Qualität aktivieren"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Die Einstellung „Hohe Qualität“ deaktiviert die Energieoptimierung, um die Webcam-Qualität zu verbessern. Der Modus kann deshalb zu erhöhtem Stromverbrauch und dadurch zu einer stärkeren Erwärmung des Geräts führen.\n\n"<b>"Warnung:"</b>" Eine längere Nutzung bei erhöhten Temperaturen kann sich negativ auf den langfristigen Akkuzustand dieses Geräts auswirken."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Nicht mehr anzeigen"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aktivieren"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Abbrechen"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Kamera auf der Rückseite"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Frontkamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standardkamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Weitere Kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Unbekannte Kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Verfügbare Kameraoptionen"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

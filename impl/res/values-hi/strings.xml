@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"फ़्रंट कैमरा इस्तेमाल करें"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"अच्छी क्वालिटी वाले मोड को बंद करें"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"अच्छी क्वालिटी वाले मोड को चालू करें"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"अच्छी क्वालिटी वाला मोड"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"अच्छी क्वालिटी वाला मोड, वेबकैम क्वालिटी में सुधार के लिए पावर ऑप्टिमाइज़ेशन को बंद कर देता है. इस मोड के इस्तेमाल से पावर सप्लाई में बढ़ोतरी हो सकती है और डिवाइस गर्म हो सकता है."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"चेतावनी:"</u></b>" अगर डिवाइस को लंबे समय तक ज़्यादा तापमान पर इस्तेमाल किया जाए, तो हो सकता है कि आपके डिवाइस की बैटरी की परफ़ॉर्मेंस पर असर पड़े."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"फिर से न दिखाएं"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"स्वीकार करें"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"\'अच्छी क्वालिटी\' मोड चालू करें"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"\'अच्छी क्वालिटी\' मोड, वेबकैम की क्वालिटी को और बेहतर बनाने के लिए पावर ऑप्टिमाइज़ेशन को बंद कर देता है. इस मोड के इस्तेमाल से पावर की काफ़ी ज़्यादा खपत हो सकती है और डिवाइस गर्म हो सकता है.\n\n"<b>"चेतावनी:"</b>" अगर डिवाइस को लंबे समय तक ज़्यादा तापमान पर इस्तेमाल किया जाए, तो हो सकता है कि आपके डिवाइस की बैटरी की परफ़ॉर्मेंस पर बुरा असर पड़े."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"दोबारा न दिखाएं"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"चालू करें"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"अभी नहीं"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"बैक कैमरा"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"फ़्रंट कैमरा"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"स्टैंडर्ड कैमरा"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"अन्य कैमरा"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"कैमरे के बारे में जानकारी नहीं है"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"कैमरे के लिए उपलब्ध विकल्प"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

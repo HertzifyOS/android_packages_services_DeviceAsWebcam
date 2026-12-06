@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Перемкнутися на фронтальну камеру"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Вимкнути високу якість"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Увімкнути високу якість"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Режим високої якості"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"У режимі високої якості вимикається оптимізація живлення, щоб покращити якість зображення з вебкамери. У цьому режимі може споживатися значно більше живлення й пристрій може нагріватися."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ПОПЕРЕДЖЕННЯ."</u></b>" Тривале користування пристроєм за високих температур може негативно вплинути на строк експлуатації його акумулятора."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Більше не показувати"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Підтверджую"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Увімкнути високу якість"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"У режимі високої якості вимикається оптимізація живлення, щоб покращити якість зображення з вебкамери. У цьому режимі може споживатися значно більше живлення й пристрій може нагріватися.\n\n"<b>"Попередження."</b>" Тривале користування пристроєм за високих температур може негативно вплинути на строк експлуатації його акумулятора."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Більше не показувати"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Увімкнути"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Скасувати"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Задня камера"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Фронтальна камера"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Стандартна камера"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Інша камера"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Невідома камера"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Доступні камери"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"ముందు వైపు కెమెరాకు మారండి"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"హై క్వాలిటీ మోడ్‌ను ఆఫ్ చేయడానికి స్విచ్ చేయండి"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"హై క్వాలిటీ మోడ్‌ను ఆన్ చేయడానికి స్విచ్ చేయండి"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"హై క్వాలిటీ మోడ్"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"వెబ్‌క్యామ్ క్వాలిటీని మెరుగుపరచడానికి హై క్వాలిటీ మోడ్, పవర్ ఆప్టిమైజేషన్‌లను డిజేబుల్ చేస్తుంది. ఈ మోడ్‌ను ఉపయోగించడం వలన విద్యుత్ సరఫరా పెరుగుతుంది, దీని కారణంగా డివైజ్ వేడెక్కవచ్చు."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"హెచ్చరిక:"</u></b>" అధిక ఉష్ణోగ్రతల వద్ద ఎక్కువసేపు ఉపయోగించడం వల్ల ఈ పరికర బ్యాటరీ స్థితిపై ప్రతికూల ప్రభావం ఉండవచ్చు."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"మళ్లీ చూపవద్దు"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"ధృవీకరించండి"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"అధిక క్వాలిటీని ఎనేబుల్ చేయండి"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"వెబ్‌క్యామ్ క్వాలిటీని మెరుగుపరచడానికి హై క్వాలిటీ, పవర్ ఆప్టిమైజేషన్‌ను డిజేబుల్ చేస్తుంది. ఈ మోడ్‌ను ఉపయోగించడం వలన విద్యుత్ సరఫరా పెరుగుతుంది, దీని కారణంగా డివైజ్ వేడెక్కవచ్చు.\n\n"<b>"హెచ్చరిక:"</b>" అధిక ఉష్ణోగ్రతల వద్ద ఎక్కువసేపు ఉపయోగించడం వల్ల ఈ డివైజ్ బ్యాటరీ స్థితిపై ప్రతికూల ప్రభావం ఉండవచ్చు."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"మళ్లీ చూపవద్దు"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"ఎనేబుల్ చేయండి"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"రద్దు చేయండి"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"వెనుక వైపు కెమెరా"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"ముందు వైపు కెమెరా"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"స్టాండర్డ్ కెమెరా"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"ఇతర కెమెరా"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"తెలియని కెమెరా"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"అందుబాటులో ఉన్న కెమెరా ఆప్షన్‌లు"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

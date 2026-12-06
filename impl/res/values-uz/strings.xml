@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Old kameraga almashish"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Yuqori sifatda suratga olishni oʻchirish"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Yuqori sifatda suratga olishni yoqish"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Yuqori sifat rejimi"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Yuqori sifat rejimi veb-kamera tasvirini yaxshilash uchun quvvatni optimallashtirishni oʻchiradi. Bu rejim sezilarli energiya sarfiga sabab boʻlishi va qurilma qizib ketishi mumkin."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"OGOHLANTIRISH:"</u></b>" Yuqori haroratlarda uzoq muddat foydalanish qurilma batareya holatiga salbiy taʼsir koʻrsatishi mumkin."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Boshqa chiqmasin"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Tasdiqlash"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Yuqori sifatni yoqish"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Veb-kamera tasvirini yanada yaxshilash uchun yuqori sifat rejimi quvvatni optimallash funksiyasini faolsizlantiradi. Ushbu rejimdan foydalanish quvvat sarfini sezilarli darajada oshirib, qurilmaning qizib ketishiga olib kelishi mumkin.\n\n"<b>"Diqqat:"</b>" Yuqori haroratda uzoq vaqt foydalanish qurilma batareyasining xizmat muddatiga salbiy ta’sir ko‘rsatishi mumkin."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Boshqa chiqmasin"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Yoqish"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Bekor qilish"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Orqa kamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Old kamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standart kamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Boshqa kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Nomaʼlum kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Mavjud kamera parametrlari"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Kalo te kamera e përparme"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Çaktivizo \"Cilësinë e lartë\""</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Aktivizo \"Cilësinë e lartë\""</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modaliteti i cilësisë së lartë"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"\"Modaliteti i cilësisë së lartë\" çaktivizon optimizimet e energjisë për të përmirësuar cilësinë e uebkamerës. Përdorimi i këtij modaliteti mund të shkaktojë konsum të lartë të energjisë, çka mund të nxehë pajisjen.‏"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"PARALAJMËRIM:"</u></b>" Përdorimi i zgjatur në temperatura të larta mund të ketë një efekt negativ në gjendjen afatgjatë të baterisë së kësaj pajisjeje."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Mos e shfaq më"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Pranoj"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Aktivizo \"Cilësinë e lartë\""</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"\"Cilësia e lartë\" çaktivizon optimizimin e energjisë për të përmirësuar cilësinë e uebkamerës. Përdorimi i këtij modaliteti mund të shkaktojë konsum të lartë të energjisë, çka mund të nxehë pajisjen.\n\n"<b>"Paralajmërim:"</b>" Përdorimi i zgjatur në temperatura të larta mund të ketë një efekt negativ në gjendjen afatgjatë të baterisë së kësaj pajisjeje."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Mos e shfaq më"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aktivizo"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Anulo"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Kamera e pasme"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Kamera e përparme"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Kamera standarde"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Kamera tjetër"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Kamera e panjohur"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Opsionet e kamerës që ofrohen"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

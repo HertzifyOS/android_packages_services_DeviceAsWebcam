@@ -17,13 +17,11 @@
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="@color/ripple">
     <item>
-        <shape android:shape="rectangle">
-            <corners
-                android:topLeftRadius="32dp"
-                android:topRightRadius="32dp"
-                android:bottomLeftRadius="32dp"
-                android:bottomRightRadius="32dp"/>
-            <solid android:color="@color/button"/>
+        <shape android:shape="oval">
+            <size
+                android:width="48dp"
+                android:height="48dp"/>
+            <solid android:color="@color/high_quality_off_button_bg"/>
         </shape>
     </item>
 </ripple>

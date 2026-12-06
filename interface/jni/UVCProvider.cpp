@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-//#define LOG_NDEBUG 0
-
 #include <jni.h>
+#include <cstring>
 #include <fstream>
 #include <iostream>
 #include <utility>
 #include <vector>
 
-#include <glob.h>
+#include <algorithm>
+#include <filesystem>
 #include <linux/usb/g_uvc.h>
 #include <linux/usb/video.h>
 #include <sys/epoll.h>
@@ -41,7 +41,7 @@ using android::base::GetUintProperty;
 constexpr int MAX_EVENTS = 10;
 constexpr uint32_t NUM_BUFFERS_ALLOC = 4;
 constexpr uint32_t USB_PAYLOAD_TRANSFER_SIZE = 3072;
-constexpr char kDeviceGlobPattern[] = "/dev/video*";
+constexpr char kDeviceDir[] = "/dev";
 constexpr char kUsbPayloadTransferSizeProperty[] = "vendor.usb.uvc.payload_transfer_size";
 
 // Taken from UVC UAPI. The kernel handles mapping these back to actual USB interfaces set up by the
@@ -53,6 +53,31 @@ constexpr uint32_t FRAME_INTERVAL_NUM = 10'000'000;
 
 namespace android {
 namespace webcam {
+
+namespace {
+static constexpr char kUvcDriverName[] = "g_uvc";
+
+/**
+ * Validates that the queried V4L2 device capability matches the Linux UVC
+ * Gadget driver ("g_uvc") and supports V4L2_CAP_VIDEO_OUTPUT on either
+ * device_caps or physical capabilities.
+ */
+bool validateUvcCapability(const struct v4l2_capability& cap) {
+    uint32_t caps = (cap.capabilities & V4L2_CAP_DEVICE_CAPS) ?
+                    cap.device_caps : cap.capabilities;
+    if (!(caps & V4L2_CAP_VIDEO_OUTPUT)) {
+        ALOGV("%s: Device does not support VIDEO_OUTPUT (caps: 0x%x)", __FUNCTION__, caps);
+        return false;
+    }
+    if (strncmp(reinterpret_cast<const char*>(cap.driver), kUvcDriverName,
+                sizeof(cap.driver)) != 0) {
+        ALOGV("%s: Driver name '%.*s' does not match expected '%s'", __FUNCTION__,
+              static_cast<int>(sizeof(cap.driver)), cap.driver, kUvcDriverName);
+        return false;
+    }
+    return true;
+}
+} // anonymous namespace
 
 Status EpollW::init() {
     int fd = epoll_create1(EPOLL_CLOEXEC);
@@ -153,10 +178,13 @@ Status UVCProvider::UVCDevice::openV4L2DeviceAndSubscribe(const std::string& vid
         return Status::ERROR;
     }
 
-    // Check that it is indeed a video output device
-    if (!(cap.capabilities & V4L2_CAP_VIDEO_OUTPUT)) {
-        ALOGE("%s V4L2 device capabilities don't contain video output, caps:  %zu", __FUNCTION__,
-              (size_t)cap.capabilities);
+    if (!validateUvcCapability(cap)) {
+        uint32_t caps = (cap.capabilities & V4L2_CAP_DEVICE_CAPS) ?
+                        cap.device_caps : cap.capabilities;
+        ALOGE("%s V4L2 device %s is not a valid UVC output device "
+              "(driver: '%.*s', caps: 0x%x)",
+              __FUNCTION__, videoNode.c_str(),
+              static_cast<int>(sizeof(cap.driver)), cap.driver, caps);
         return Status::ERROR;
     }
 
@@ -178,7 +206,7 @@ Status UVCProvider::UVCDevice::openV4L2DeviceAndSubscribe(const std::string& vid
     return Status::OK;
 }
 
-static bool isVideoOutputDevice(const char* dev) {
+static bool isUvcDeviceNode(const char* dev) {
     base::unique_fd fd(open(dev, O_RDWR));
     if (fd.get() < 0) {
         ALOGW("%s Opening V4L2 node %s failed %s", __FUNCTION__, dev, strerror(errno));
@@ -192,11 +220,11 @@ static bool isVideoOutputDevice(const char* dev) {
         return false;
     }
 
-    if (capability.device_caps & V4L2_CAP_VIDEO_OUTPUT) {
-        ALOGI("%s device %s supports VIDEO_OUTPUT", __FUNCTION__, dev);
+    if (validateUvcCapability(capability)) {
+        ALOGI("%s device %s is a valid UVC output device", __FUNCTION__, dev);
         return true;
     }
-    ALOGV("%s device %s does not support VIDEO_OUTPUT", __FUNCTION__, dev);
+    ALOGV("%s device %s is not a valid UVC output device", __FUNCTION__, dev);
     return false;
 }
 
@@ -347,21 +375,44 @@ void UVCProvider::UVCDevice::closeUVCFd() {
 std::string UVCProvider::getVideoNode(const std::unordered_set<std::string>& ignoredNodes) {
     std::string devNode;
     ALOGV("%s start scanning for existing V4L2 OUTPUT devices", __FUNCTION__);
-    glob_t globRes;
-    glob(kDeviceGlobPattern, /*flags*/ 0, /*error_callback*/ nullptr, &globRes);
-    for (unsigned int i = 0; i < globRes.gl_pathc; ++i) {
-        auto& node = globRes.gl_pathv[i];
-        ALOGV("%s file: %s", __FUNCTION__, node);
+
+    std::vector<std::string> candidates;
+    std::error_code ec;
+    for (const auto& entry : std::filesystem::directory_iterator(kDeviceDir, ec)) {
+        const auto& path = entry.path();
+        std::string filename = path.filename().string();
+        if (filename.starts_with("video")) {
+            candidates.push_back(path.string());
+        }
+    }
+    if (ec) {
+        ALOGE("%s directory_iterator failed: %s", __FUNCTION__, ec.message().c_str());
+        return devNode;
+    }
+
+    // Sort nodes naturally by their V4L2 index so that video2 is checked before video10.
+    std::sort(candidates.begin(), candidates.end(),
+              [&](const std::string& a, const std::string& b) {
+        // /dev/video10 always comes after /dev/video2
+        if (a.size() > b.size()) { return false; }
+
+        // /dev/video2 always comes before /dev/video10
+        if (a.size() < b.size()) { return true; }
+
+        return a.compare(b) < 0; // simple comparison between video10 and video22
+    });
+
+    for (const auto& node : candidates) {
+        ALOGV("%s file: %s", __FUNCTION__, node.c_str());
 
         // Skip if the node should be ignored
         if (ignoredNodes.find(node) != ignoredNodes.end()) { continue; }
 
-        if (isVideoOutputDevice(node)) {
-            devNode = globRes.gl_pathv[i];
+        if (isUvcDeviceNode(node.c_str())) {
+            devNode = node;
             break;
         }
     }
-    globfree(&globRes);
     return devNode;
 }
 

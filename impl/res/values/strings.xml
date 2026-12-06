@@ -32,11 +32,11 @@
     <string name="toggle_high_quality_description_off">Switch High Quality off</string>
     <string name="toggle_high_quality_description_on">Switch High Quality on</string>
     <!-- High Quality warning dialog -->
-    <string name="hq_warning_dialog_title">High Quality Mode</string>
-    <string name="hq_warning_dialog_content_1">High Quality Mode disables power optimizations to improve webcam quality. Using this mode may cause significant power draw which can heat up the device.</string>
-    <string name="hq_warning_dialog_content_2"><b><u>WARNING:</u></b> Prolonged usage at high temperatures may have an adverse effect on the long term battery health of this device.</string>
-    <string name="hq_warning_dialog_dont_show_again">Don\'t show again</string>
-    <string name="hq_warning_dialog_button_ack">Acknowledge</string>
+    <string name="hq_warning_dialog_title">Enable High Quality</string>
+    <string name="hq_warning_dialog_content_1">High quality disables power optimization to improve webcam quality. Using this mode may cause significant power draw which can heat up the device.\n\n<b>Warning:</b> Prolonged usage at high temperatures may have an adverse effect on the long term battery health of this device.</string>
+    <string name="hq_warning_dialog_dont_show_again">Do not show again</string>
+    <string name="hq_warning_dialog_button_enable">Enable</string>
+    <string name="hq_warning_dialog_button_cancel">Cancel</string>
 
     <!-- Strings for reading/writing user preferences to SharedPreferences -->
     <string name="prefs_file_name" translatable="false">com.android.DeviceAsWebcam.user.prefs</string>
@@ -58,4 +58,7 @@
     <string name="list_item_text_unknown_camera">Unknown camera</string>
     <!-- Accessibility description for the OK button -->
     <string name="camera_options_list_description">Available camera options</string>
+
+    <!-- Strings for Zoom Toggle Bar -->
+    <string name="zoom_toggle_multiplication_symbol">×</string>
 </resources>

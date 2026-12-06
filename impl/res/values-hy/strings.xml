@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Միացնել դիմային տեսախցիկը"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Անջատել բարձր որակը"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Միացնել բարձր որակը"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Բարձր որակի ռեժիմ"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Բարձր որակի ռեժիմն անջատում է էլեկտրասպառման օպտիմալացումը՝ վեբ տեսախցիկի որակը բարելավելու համար։ Այս ռեժիմի օգտագործումը կարող է հանգեցնել էլեկտրաէներգիայի զգալի սպառմանը, ինչի պատճառով սարքը կարող է տաքանալ։"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ՆԱԽԱԶԳՈՒՇԱՑՈՒՄ․"</u></b>" բարձր ջերմաստիճաններում երկարատև օգտագործումը կարող է ապագայում բացասական ազդեցություն ունենալ այս սարքի մարտկոցի վիճակի վրա։"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Այլևս ցույց չտալ"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Հաստատել"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Միացնել բարձր որակը"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Բարձր որակի ռեժիմն անջատում է էլեկտրասպառման օպտիմալացումը՝ վեբ տեսախցիկի որակը բարելավելու համար։ Այս ռեժիմի օգտագործումը կարող է հանգեցնել էլեկտրաէներգիայի զգալի սպառմանը, ինչի պատճառով սարքը կարող է տաքանալ։\n\n"<b>"Նախազգուշացում․"</b>" բարձր ջերմաստիճաններում երկարատև օգտագործումը կարող է ապագայում բացասական ազդեցություն ունենալ այս սարքի մարտկոցի վիճակի վրա։"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Այլևս ցույց չտալ"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Միացնել"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Չեղարկել"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Հիմնական տեսախցիկ"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Դիմային տեսախցիկ"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Ստանդարտ տեսախցիկ"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Այլ տեսախցիկ"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Անհայտ տեսախցիկ"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Հասանելի տեսախցիկներ"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

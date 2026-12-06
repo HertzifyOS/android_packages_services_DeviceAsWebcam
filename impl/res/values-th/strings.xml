@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"เปลี่ยนเป็นกล้องหน้า"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"ปิดโหมดคุณภาพสูง"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"เปิดโหมดคุณภาพสูง"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"โหมดคุณภาพสูง"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"โหมดคุณภาพสูงจะปิดใช้การเพิ่มประสิทธิภาพการใช้ไฟเพื่อปรับปรุงคุณภาพเว็บแคม การใช้โหมดนี้อาจทำให้มีการดึงไฟปริมาณมากซึ่งจะส่งผลให้อุปกรณ์ร้อนได้"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"คำเตือน:"</u></b>" การใช้งานขณะที่อุณหภูมิสูงเป็นเวลานานอาจส่งผลเสียต่อประสิทธิภาพแบตเตอรี่ของอุปกรณ์นี้ในระยะยาว"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"ไม่ต้องแสดงอีก"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"รับทราบ"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"เปิดใช้คุณภาพสูง"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"คุณภาพสูงจะปิดใช้การเพิ่มประสิทธิภาพการใช้ไฟเพื่อปรับปรุงคุณภาพเว็บแคม การใช้โหมดนี้อาจทำให้มีการดึงไฟปริมาณมากซึ่งจะส่งผลให้อุปกรณ์ร้อนได้\n\n"<b>"คำเตือน:"</b>" การใช้งานขณะที่อุณหภูมิสูงเป็นเวลานานอาจส่งผลเสียต่อประสิทธิภาพแบตเตอรี่ของอุปกรณ์นี้ในระยะยาว"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"ไม่ต้องแสดงอีก"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"เปิดใช้"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"ยกเลิก"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"กล้องหลัง"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"กล้องหน้า"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"กล้องมาตรฐาน"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"กล้องอื่นๆ"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"กล้องที่ไม่รู้จัก"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"ตัวเลือกกล้องที่พร้อมใช้งาน"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

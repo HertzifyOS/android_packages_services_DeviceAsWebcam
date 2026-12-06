@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  ~ Copyright (C) 2023 The Android Open Source Project
+  ~ Copyright (C) 2026 The Android Open Source Project
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -16,14 +16,12 @@
   -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="@color/ripple">
-  <item>
-    <shape android:shape="rectangle">
-      <corners
-          android:topLeftRadius="32dp"
-          android:topRightRadius="32dp"
-          android:bottomLeftRadius="32dp"
-          android:bottomRightRadius="32dp"/>
-      <solid android:color="@color/high_quality_button_bg"/>
-    </shape>
-  </item>
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:width="48dp"
+                android:height="48dp"/>
+            <solid android:color="@color/high_quality_on_button_bg"/>
+        </shape>
+    </item>
 </ripple>

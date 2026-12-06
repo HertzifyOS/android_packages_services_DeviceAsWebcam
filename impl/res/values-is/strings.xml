@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Skipta yfir í fremri myndavél"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Slökkva á hágæðum"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Kveikja á hágæðum"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Hágæðastilling"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Hágæðastilling slekkur á fínstillingum afls til að bæta gæði vefmyndavélar. Að nota þessa stillingu getur valdið umtalsverðri aflsveiflu sem getur hitað tækið."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"VIÐVÖRUN:"</u></b>" Langvarandi notkun við hátt hitastig getur haft skaðleg áhrif á langtímaástand rafhlöðu tækisins."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Ekki sýna aftur"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Staðfesta"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Kveikja á miklum gæðum"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Hágæði slökkva á fínstillingum afls til að bæta gæði vefmyndavélar. Að nota þessa stillingu getur valdið umtalsverðri aflsveiflu sem getur hitað tækið.\n\n"<b>"Viðvörun:"</b>" Langvarandi notkun við hátt hitastig getur haft skaðleg áhrif á langtímaástand rafhlöðu tækisins."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Ekki birta aftur"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Virkja"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Hætta við"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Aftari myndavél"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Fremri myndavél"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Stöðluð myndavél"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Önnur myndavél"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Óþekkt myndavél"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Tiltækir myndavélarkostir"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

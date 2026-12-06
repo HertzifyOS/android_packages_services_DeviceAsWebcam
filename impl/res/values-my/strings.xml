@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"ရှေ့ကင်မရာသို့ ပြောင်းရန်"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"အရည်အသွေးမြင့် ပြောင်းရန် ပိတ်ထားသည်"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"အရည်အသွေးမြင့် ပြောင်းရန် ဖွင့်ထားသည်"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"အရည်အသွေးမြင့်မုဒ်"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"ဝဘ်ကမ်အရည်အသွေး ပိုကောင်းအောင်လုပ်ရန် ‘အရည်အသွေးမြင့်မုဒ်’ သည် ပါဝါပိုကောင်းအောင်ပြုလုပ်မှုများကို ပိတ်သည်။ ဤမုဒ်သုံးခြင်းဖြင့် စက်ကိုအပူတက်စေပြီး သိသာသော ပါဝါဆွဲယူမှု ဖြစ်စေနိုင်သည်။"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"သတိပေးချက်-"</u></b>" မြင့်မားသောအပူချိန်တွင် ကြာရှည်စွာအသုံးပြုမှုသည် ဤစက်၏ ရေရှည်ဘက်ထရီအခြေအနေအပေါ် ဆိုးရွားသောသက်ရောက်မှု ရှိနိုင်သည်။"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"ထပ်မပြပါနှင့်"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"အသိအမှတ်ပြုရန်"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"‘အရည်အသွေးမြင့်’ ဖွင့်ရန်"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"\'အရည်အသွေးမြင့်\' သည် ဝဘ်ကမ်အရည်အသွေး ပိုကောင်းစေရန် ပါဝါပိုကောင်းအောင်လုပ်ခြင်းကို ပိတ်သည်။ ဤမုဒ်သုံးခြင်းဖြင့် စက်ကိုအပူတက်စေပြီး သိသာသော ပါဝါဆွဲယူမှု ဖြစ်စေနိုင်သည်။\n\n"<b>"သတိပေးချက်-"</b>" မြင့်မားသောအပူချိန်တွင် ကြာရှည်စွာအသုံးပြုမှုသည် ဤစက်ပစ္စည်း၏ ရေရှည်ဘက်ထရီအခြေအနေအပေါ် ဆိုးရွားသောသက်ရောက်မှု ရှိနိုင်သည်။"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"ထပ်မပြပါနှင့်"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"ဖွင့်ရန်"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"မလုပ်တော့"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"နောက်ကင်မရာ"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"ရှေ့ကင်မရာ"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"ပုံမှန်ကင်မရာ"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"အခြားကင်မရာ"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"အမည်မသိ ကင်မရာ"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"ရနိုင်သည့် ကင်မရာရွေးစရာများ"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"ဆ"</string>
 </resources>

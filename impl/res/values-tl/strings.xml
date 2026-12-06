@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Lumipat sa camera sa harap"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"I-off ang Mataas na Kalidad"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"I-on ang Mataas na Kalidad"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"High Quality Mode"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Dini-disable ng High Quality Mode ang mga pag-optimize ng kuryente para mapahusay ang kalidad ng webcam. Posibleng magdulot ng malakas na konsumo sa kuryente ang paggamit sa mode na ito na puwedeng magpainit sa device."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"BABALA:"</u></b>" Posibleng magdulot ng masamang epekto sa pangmatagalang kalagayan ng baterya ng device na ito ang matagal na paggamit nang may mataas na temperatura."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Huwag nang ipakita ulit"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Tanggapin"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"I-enable ang Mataas na Kalidad"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Dini-disable ng mataas na kalidad ang pag-optimize ng kuryente para mapahusay ang kalidad ng webcam. Posibleng magdulot ng malakas na konsumo sa kuryente ang paggamit sa mode na ito na puwedeng magpainit sa device.\n\n"<b>"Babala:"</b>" Posibleng magdulot ng masamang epekto sa pangmatagalang tagal ng baterya ng device na ito ang matagal na paggamit nang may mataas na temperatura."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Huwag ipakita ulit"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"I-enable"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Kanselahin"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Camera sa likod"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Camera sa harap"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standard na camera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Iba pang camera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Hindi kilalang camera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Mga available na opsyon sa camera"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

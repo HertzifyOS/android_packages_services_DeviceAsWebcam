@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Canvia a la càmera frontal"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"L\'interruptor d\'alta qualitat està desactivat"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"L\'interruptor d\'alta qualitat està activat"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Mode Alta qualitat"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"El mode Alta qualitat desactiva les optimitzacions de la bateria per millorar la qualitat de la càmera web. Fer servir aquest mode pot causar un consum de bateria significatiu que escalfi el dispositiu."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ADVERTIMENT:"</u></b>" l\'ús prolongat a altes temperatures pot tenir un efecte advers en l\'estat de la bateria d\'aquest dispositiu a llarg termini."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"No ho tornis a mostrar"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Confirma"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Activa Alta qualitat"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"El mode Alta qualitat desactiva l\'optimització de la bateria per millorar la qualitat de la càmera web. Fer servir aquest mode pot causar un consum de bateria significatiu que escalfi el dispositiu.\n\n"<b>"Advertiment"</b>": l\'ús prolongat a altes temperatures pot tenir un efecte advers en l\'estat de la bateria d\'aquest dispositiu a llarg termini."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"No ho tornis a mostrar"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Activa"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Cancel·la"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Càmera posterior"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Càmera frontal"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Càmera estàndard"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Una altra càmera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Càmera desconeguda"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Opcions de càmera disponibles"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

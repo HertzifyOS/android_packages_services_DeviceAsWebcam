@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"ສະຫຼັບໄປໃຊ້ກ້ອງຖ່າຍຮູບໜ້າ"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"ປິດໂໝດຄຸນນະພາບສູງ"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"ເປີດໂໝດຄຸນນະພາບສູງ"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"ໂໝດຄຸນນະພາບສູງ"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"ໂໝດຄຸນນະພາບສູງຈະປິດການນຳໃຊ້ການເພີ່ມປະສິດທິພາບພະລັງງານເພື່ອປັບປຸງຄຸນນະພາບເວັບແຄມ. ການໃຊ້ໂໝດນີ້ອາດເຮັດໃຫ້ເກີດການດຶງເອົາພະລັງງານຈຳນວນຫຼວງຫຼາຍ ເຊິ່ງອາດເຮັດໃຫ້ອຸປະກອນຮ້ອນຂຶ້ນໄດ້."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ຄຳເຕືອນ:"</u></b>" ການນຳໃຊ້ເປັນເວລາດົນໃນອຸນຫະພູມສູງອາດສົ່ງຜົນກະທົບທາງລົບຕໍ່ສຸຂະພາບແບັດເຕີຣີໃນໄລຍະຍາວຂອງອຸປະກອນນີ້."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"ບໍ່ຕ້ອງສະແດງອີກ"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"ຮັບຊາບ"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"ເປີດໃຊ້ຄຸນນະພາບສູງ"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"ຄຸນນະພາບສູງຈະປິດໃຊ້ການເພີ່ມປະສິດທິພາບການໃຊ້ໄຟເພື່ອປັບປຸງຄຸນນະພາບເວັບແຄມ. ການໃຊ້ໂໝດນີ້ອາດເຮັດໃຫ້ມີການດຶງໄຟປະລິມານຫຼາຍ ເຊິ່ງຈະສົ່ງຜົນໃຫ້ອຸປະກອນຮ້ອນໄດ້.\n\n"<b>"ຄຳເຕືອນ:"</b>" ການນຳໃຊ້ໃນຂະນະທີ່ອຸນຫະພູມສູງເປັນເວລາດົນອາດສົ່ງຜົນເສຍຕໍ່ສຸຂະພາບແບັດເຕີຣີຂອງອຸປະກອນນີ້ໃນໄລຍະຍາວ."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"ບໍ່ຕ້ອງສະແດງອີກ"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"ເປີດການນຳໃຊ້"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"ຍົກເລີກ"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"ກ້ອງຖ່າຍຮູບຫຼັງ"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"ກ້ອງຖ່າຍຮູບໜ້າ"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"ກ້ອງຖ່າຍຮູບມາດຕະຖານ"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"ກ້ອງຖ່າຍຮູບອື່ນໆ"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"ກ້ອງຖ່າຍຮູບທີ່ບໍ່ຮູ້ຈັກ"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"ຕົວເລືອກກ້ອງຖ່າຍຮູບທີ່ສາມາດໃຊ້ໄດ້"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

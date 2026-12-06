@@ -20,27 +20,34 @@
     <color name="icPressed">#AAFFFFFF</color>
 
     <color name="ripple">@android:color/system_accent1_700</color>
-    <color name="bg">@android:color/system_neutral2_900</color>
+    <color name="bg">#000000</color>
     <color name="button">@android:color/system_accent1_500</color>
 
     <color name="selector_dialog_bg">@android:color/system_neutral1_900</color>
-    <color name="selector_dialog_list_header">@android:color/system_neutral1_900</color>
-    <color name="selector_dialog_list_item">@android:color/system_neutral1_900</color>
-    <color name="selector_dialog_list_radio_button">@android:color/system_neutral1_900</color>
     <color name="selector_dialog_list_ripple">@android:color/system_accent1_700</color>
     <color name="list_item_camera_item_primary_color">#FFDDDDDD</color>
+
+    <color name="camera_flip_button_background_color">#DB222222</color>
+    <color name="camera_flip_button_icon_color">@android:color/white</color>
+
+    <color name="high_quality_off_button_bg">@android:color/system_surface_container_high_dark</color>
+    <color name="high_quality_off_icon_color">@android:color/system_on_surface_dark</color>
+    <color name="high_quality_on_button_bg">@android:color/system_primary_fixed</color>
+    <color name="high_quality_on_icon_color">@android:color/system_on_primary_fixed</color>
 
     <color name="high_quality_button_bg">#BF000000</color>
     <color name="high_quality_on">@android:color/system_accent1_200</color>
     <color name="high_quality_off">@android:color/system_accent2_400</color>
     <color name="high_quality_warning">@android:color/system_error_light</color>
-    <color name="high_quality_ack_button">@android:color/system_accent1_700</color>
 
-    <color name="zoom_knob_background_color">@android:color/system_accent1_500</color>
+    <color name="zoom_knob_background_color">@android:color/system_secondary_fixed</color>
     <color name="zoom_seek_bar_background_color">#DB222222</color>
     <color name="zoom_seek_bar_stroke_color">#80FFFFFF</color>
-    <color name="zoom_toggle_button_background_color">@android:color/system_accent1_500</color>
-    <color name="zoom_ui_toggle_bar_text_color">#FFFFFF</color>
+    <color name="zoom_toggle_button_background_color">@android:color/system_secondary_fixed</color>
+    <color name="zoom_ui_selected_toggle_bar_text_color">@android:color/system_on_secondary_fixed</color>
+    <color name="zoom_ui_unselected_toggle_bar_text_color">#FFFFFF</color>
+    <color name="zoom_ui_knob_text_color">@android:color/system_on_secondary_fixed</color>
+
 
     <color name="focus_indicator_background_color">#40FFFFFF</color>
 </resources>

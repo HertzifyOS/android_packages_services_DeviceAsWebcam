@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"முன்பக்கக் கேமராவிற்கு மாறும்"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"உயர்தரத்தை முடக்கும்"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"உயர்தரத்தை இயக்கும்"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"உயர்தரப் பயன்முறை"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"வெப்கேம் தரத்தை மேம்படுத்த, பேட்டரி மேம்பாடுகளை உயர்தரப் பயன்முறை முடக்கும். இந்தப் பயன்முறையைப் பயன்படுத்தும்போது, கணிசமான அளவில் பேட்டரி உபயோகிக்கப்படலாம், இதனால் சாதனம் சூடாகலாம்."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"எச்சரிக்கை:"</u></b>" அதிக வெப்பநிலைகளில் தொடர்ந்து பயன்படுத்தினால், இந்தச் சாதனத்தின் நீண்டகால பேட்டரி நிலையில் பாதகமான விளைவு ஏற்படக்கூடும்."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"மீண்டும் காட்டாதே"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"ஏற்கிறேன்"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"உயர்தரத்தை இயக்கு"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"வெப்கேம் தரத்தை மேம்படுத்த, பேட்டரி மேம்பாட்டை உயர்தரம் மோட் முடக்கும். இந்த மோடைப் பயன்படுத்தும்போது, கணிசமான அளவில் பேட்டரி உபயோகிக்கப்படலாம், இதனால் சாதனம் சூடாகலாம்.\n\n"<b>"எச்சரிக்கை:"</b>" அதிக வெப்பநிலைகளில் தொடர்ந்து பயன்படுத்தினால், இந்தச் சாதனத்தின் நீண்டகால பேட்டரி திறன் பாதிக்கப்படக்கூடும்."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"மீண்டும் காட்டாதே"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"இயக்கு"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"ரத்துசெய்"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"பின்பக்கக் கேமரா"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"முன்பக்கக் கேமரா"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"நிலையான கேமரா"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"மற்ற கேமரா"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"அறியப்படாத கேமரா"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"கிடைக்கக்கூடிய கேமரா விருப்பங்கள்"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

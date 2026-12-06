@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Prelazak na prednju kameru"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Isključivanje visoke kvalitete"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Uključivanje visoke kvalitete"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Način rada visoke kvalitete"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Način visoke kvalitete onemogućuje optimizaciju napajanja radi poboljšanja kvalitete web-kamere. Upotreba tog načina može dovesti do značajne potrošnje energije, zbog čega se uređaj može pregrijati."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"UPOZORENJE:"</u></b>" produljena upotreba na visokim temperaturama može imati negativan učinak na dugotrajno stanje baterije tog uređaja."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Ne prikazuj ponovno"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Potvrdi"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Omogući visoku kvalitetu"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Visoka kvaliteta onemogućuje optimizaciju napajanja radi poboljšanja kvalitete web-kamere. Upotreba tog načina može dovesti do značajne potrošnje energije, zbog čega se uređaj može pregrijati.\n\n"<b>"Upozorenje:"</b>" produljena upotreba na visokim temperaturama može imati negativan učinak na dugotrajno stanje baterije tog uređaja."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Ne prikazuj ponovo"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Omogući"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Odustani"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Stražnja kamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Prednja kamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standardna kamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Ostale kamere"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Nepoznata kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Dostupne opcije kamere"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

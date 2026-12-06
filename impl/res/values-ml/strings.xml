@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"മുൻ ക്യാമറയിലേക്ക് മാറുക"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"\'ഉയർന്ന നിലവാരം\' ബട്ടൺ ഓഫാക്കുക"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"\'ഉയർന്ന നിലവാരം\' ബട്ടൺ ഓണാക്കുക"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"ഉയർന്ന നിലവാരം മോഡ്"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"വെബ്ക്യാം നിലവാരം മെച്ചപ്പെടുത്താൻ, ഉയർന്ന നിലവാരം മോഡ്, പവർ ഒപ്റ്റിമൈസേഷൻ പ്രവർത്തനരഹിതമാക്കും. ഈ മോഡ് ഉപയോഗിക്കുന്നത്, ഉപകരണം ചൂടാകാൻ ഇടവരുത്തുന്ന പവർ ഡ്രോയ്ക്ക് കാരണമായേക്കാം."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"മുന്നറിയിപ്പ്:"</u></b>" ഉയർന്ന താപനിലയിൽ ദീർഘനേരത്തേക്ക് ഉപയോഗിക്കുന്നത്, ഈ ഉപകരണത്തിന്റെ ദീർഘകാല ബാറ്ററി ക്ഷമതയെ പ്രതികൂലമായി ബാധിച്ചേക്കാം."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"വീണ്ടും കാണിക്കരുത്"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"അംഗീകരിക്കുക"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"ഉയർന്ന നിലവാരം പ്രവർത്തനക്ഷമമാക്കുക"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"വെബ്ക്യാം നിലവാരം മെച്ചപ്പെടുത്താൻ \'ഉയർന്ന നിലവാരം\' പവർ ഒപ്റ്റിമൈസേഷൻ പ്രവർത്തനരഹിതമാക്കും. ഈ മോഡ് ഉപയോഗിക്കുന്നത് ബാറ്ററി വേഗത്തിൽ തീരാനും ഉപകരണം ചൂടാകാനും കാരണമായേക്കാം.\n\n"<b>"മുന്നറിയിപ്പ്:"</b>" ഉയർന്ന താപനിലയിൽ ദീർഘനേരം ഉപയോഗിക്കുന്നത് ഉപകരണത്തിന്റെ ബാറ്ററിയുടെ ആയുസ്സിനെ ദോഷകരമായി ബാധിച്ചേക്കാം."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"വീണ്ടും കാണിക്കരുത്"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"പ്രവർത്തനക്ഷമമാക്കുക"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"റദ്ദാക്കുക"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"പിന്നിലെ ക്യാമറ"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"മുന്നിലെ ക്യാമറ"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"സ്‌റ്റാൻഡേർഡ് ക്യാമറ"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"മറ്റ് ക്യാമറ"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"അജ്ഞാതമായ ക്യാമറ"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"ലഭ്യമായ ക്യാമറാ ഓപ്‌ഷനുകൾ"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

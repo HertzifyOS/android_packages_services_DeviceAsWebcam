@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Префрли на предната камера"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Исклучено префрлање на висок квалитет"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Вклучено префрлање на висок квалитет"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Режим на висок квалитет"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"„Режимот на висок квалитет“ ги оневозможува оптимизациите на напојувањето со струја за да се подобри квалитетот на веб-камерата. Користењето на режимов може да предизвика значителна потрошувачка на струја што може да го загрее уредот."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ПРЕДУПРЕДУВАЊЕ:"</u></b>" долготрајното користење високи температури може да влијае негативно врз состојбата на батеријата на уредов долгорочно."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Не прикажувај повторно"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Прифатете"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Овозможи „Режим на висок квалитет“"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"„Режимот на висок квалитет“ ја оневозможува оптимизацијата на напојувањето со струја за да се подобри квалитетот на веб-камерата. Користењето на режимов може да предизвика значителна потрошувачка на струја што може да го загрее уредот.\n\n"<b>"Предупредување:"</b>" Долготрајното користење при високи температури може да влијае негативно врз состојбата на батеријата на уредов долгорочно."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Не прикажувај повторно"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Овозможи"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Откажи"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Задна камера"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Предна камера"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Стандардна камера"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Друга камера"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Непозната камера"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Достапни опции за камерата"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

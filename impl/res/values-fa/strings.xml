@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"جابه‌جایی به دوربین جلو"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"خاموش کردن کیفیت بالا"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"روشن کردن کیفیت بالا"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"حالت کیفیت بالا"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"«حالت کیفیت بالا» بهینه‌سازی نیرو را برای بهبود کیفیت وب‌کم غیرفعال می‌کند. استفاده از این حالت ممکن است باعث افزایش قابل‌توجه مصرف باتری شود که می‌تواند منجر به گرم شدن دستگاه شود."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"هشدار:"</u></b>" استفاده طولانی‌مدت در دماهای بالا ممکن است تأثیر نامطلوب بر سلامت باتری این دستگاه داشته باشد."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"دیگر نشان داده نشود"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"تصدیق کردن"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"فعال کردن کیفیت بالا"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"حالت «کیفیت بالا» برای بهبود کیفیت وب‌کم، بهینه‌سازی مصرف باتری را غیرفعال می‌کند. استفاده از این حالت ممکن است باعث افزایش قابل‌توجه مصرف باتری شود که می‌تواند به گرم شدن دستگاه منجر شود.\n\n"<b>"هشدار:"</b>" استفاده طولانی‌مدت در دماهای بالا ممکن است در بلندمدت تأثیر نامطلوب بر سلامت باتری این دستگاه داشته باشد."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"دیگر نشان داده نشود"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"فعال کردن"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"لغو کردن"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"دوربین پشت"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"دوربین جلو"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"دوربین استاندارد"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"دوربین دیگر"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"دوربین ناشناس"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"گزینه‌های دوربین دردسترس"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

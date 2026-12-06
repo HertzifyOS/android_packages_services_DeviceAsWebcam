@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Превключване към предната камера"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Изключване на опцията за високо качество"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Включване на опцията за високо качество"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Режим на високо качество"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Режимът на високо качество деактивира функциите за оптимизиране на захранването, за да се подобри детайлността на видеото от уеб камерата. Използването на този режим може да доведе до значително енергопотребление и загряване на устройството."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ПРЕДУПРЕЖДЕНИЕ"</u>":"</b>" Продължителното използване на устройството при високи температури може да има неблагоприятен ефект върху състоянието на батерията му в дългосрочен план."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Да не се показва отново"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Потвърждаване"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Активиране на високото качество"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Високото качество деактивира функциите за оптимизиране на батерията, за да се подобри детайлността на видеото от уеб камерата. Използването на този режим може да доведе до значително енергопотребление и загряване на устройството.\n\n"<b>"Предупреждение"</b>": Продължителното използване на устройството при високи температури може да има неблагоприятен ефект върху състоянието на батерията му в дългосрочен план."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Да не се показва отново"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Активиране"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Отказ"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Задна камера"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Предна камера"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Стандартна камера"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Друга камера"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Неизвестна камера"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Налични опции за камерата"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

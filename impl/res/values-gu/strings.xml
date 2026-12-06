@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"ફ્રન્ટ કૅમેરા પર સ્વિચ કરો"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"ઉચ્ચ ક્વૉલિટીની સુવિધા બંધ કરો"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"ઉચ્ચ ક્વૉલિટીની સુવિધા ચાલુ કરો"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"ઉચ્ચ ક્વૉલિટી મોડ"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"ઉચ્ચ ક્વૉલિટી મોડ વેબકૅમ ક્વૉલિટી સુધારવા માટે પાવર ઑપ્ટિમાઇઝેશનને બંધ કરે છે. આ મોડનો ઉપયોગ કરવાથી નોંધપાત્ર પ્રમાણમાં પાવર ખેંચાઈ શકે છે જેનાથી ડિવાઇસ ગરમ થઈ શકે છે."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ચેતવણી:"</u></b>" ઊંચા તાપમાને લાંબા સમય સુધી ઉપયોગ આ ડિવાઇસની બૅટરીની ક્ષમતા પર પ્રતિકૂળ અસર કરી શકે છે."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"ફરીથી બતાવશો નહીં"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"સ્વીકારો"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"ઉચ્ચ ક્વૉલિટી ચાલુ કરો"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"ઉચ્ચ ક્વૉલિટી મોડ વેબકૅમ ક્વૉલિટીને બહેતર બનાવવા માટે પાવર ઑપ્ટિમાઇઝેશનને બંધ કરે છે. આ મોડનો ઉપયોગ કરવાથી નોંધપાત્ર પ્રમાણમાં પાવર ખેંચાઈ શકે છે જેનાથી ડિવાઇસ ગરમ થઈ શકે છે.\n\n"<b>"ચેતવણી:"</b>" ઊંચા તાપમાને લાંબા સમય સુધી ઉપયોગ આ ડિવાઇસની બૅટરીની ક્ષમતા પર પ્રતિકૂળ અસર કરી શકે છે."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"ફરી બતાવશો નહીં"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"ચાલુ કરો"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"રદ કરો"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"બૅક કૅમેરા"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"ફ્રન્ટ કૅમેરા"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"સ્ટૅન્ડર્ડ કૅમેરા"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"અન્ય કૅમેરા"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"અજાણ્યો કૅમેરા"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"કૅમેરાના ઉપલબ્ધ વિકલ્પો"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

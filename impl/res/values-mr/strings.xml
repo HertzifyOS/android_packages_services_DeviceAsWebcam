@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"फ्रंट कॅमेरावर स्विच करा"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"उच्च गुणवत्ता बंद करा"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"उच्च गुणवत्ता सुरू करा"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"उच्च गुणवत्ता मोड"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"वेबकॅमच्या गुणवत्तेमध्ये सुधारणा करण्यासाठी उच्च गुणवत्ता मोड पॉवर ऑप्टिमायझेशन बंद करतो. हा मोड वापरल्यामुळे लक्षणीय प्रमाणात पॉवर वापरली जाऊ शकते, ज्यामुळे डिव्हाइस गरम होण्याची शक्यता असते."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"चेतावणी:"</u></b>" हे डिव्हाइस उच्च तापमानावर दीर्घकाळ वापरल्यास, त्याच्या बॅटरीच्या स्थितीवर दीर्घकालीन प्रतिकूल परिणाम होऊ शकतो."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"पुन्हा दाखवू नका"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"स्वीकारा"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"उच्च गुणवत्ता सुरू करा"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"वेबकॅमच्या गुणवत्तेमध्ये सुधारणा करण्यासाठी उच्च गुणवत्ता पॉवर ऑप्टिमायझेशन बंद करते. हा मोड वापरल्यामुळे लक्षणीय प्रमाणात पॉवर वापरली जाऊ शकते, ज्यामुळे डिव्हाइस गरम होण्याची शक्यता असते.\n\n"<b>"चेतावणी:"</b>" हे डिव्हाइस उच्च तापमानावर दीर्घकाळ वापरल्यास, त्याच्या बॅटरीच्या स्थितीवर दीर्घकालीन प्रतिकूल परिणाम होऊ शकतो."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"पुन्हा दाखवू नका"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"सुरू करा"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"रद्द करा"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"बॅक कॅमेरा"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"फ्रंट कॅमेरा"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"साधारण कॅमेरा"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"इतर कॅमेरा"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"अज्ञात कॅमेरा"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"उपलब्ध कॅमेरा पर्याय"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

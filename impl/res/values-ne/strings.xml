@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"अगाडिको क्यामेरा प्रयोग गर्नुहोस्"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"\"उच्च गुणस्तर\" मोड अफ गर्नुहोस्"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"\"उच्च गुणस्तर\" मोड अन गर्नुहोस्"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"उच्च गुणस्तर मोड"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"उच्च गुणस्तर मोडले वेबक्यामको गुणस्तर सुधार गर्न पावर अप्टिमाइजेसन अफ गर्छ। यो मोड प्रयोग गर्दा बिजुली निकै खपत हुने हुनाले डिभाइस तात्न सक्छ।"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"चेतावनी:"</u></b>" लामो समयसम्म उच्च तापक्रममा प्रयोग गर्दा यो डिभाइसको ब्याट्रीको दीर्घकालीन अवस्थामा प्रतिकूल प्रभाव पर्न सक्छ।"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"फेरि नदेखाउनुहोस्"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"स्वीकार गर्नुहोस्"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"उच्च गुणस्तरलाई सक्षम पार्नुहोस्"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"उच्च गुणस्तर मोडले वेबक्यामको गुणस्तर सुधार गर्न पावर अप्टिमाइजेसन अफ गर्छ। यो मोड प्रयोग गर्दा बिजुली निकै खपत हुने हुनाले डिभाइस तात्न सक्छ।\n\n"<b>"चेतावनी:"</b>" लामो समयसम्म उच्च तापक्रममा प्रयोग गर्दा यो डिभाइसको ब्याट्रीको दीर्घकालीन अवस्थामा प्रतिकूल प्रभाव पर्न सक्छ।"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"फेरि नदेखाउनुहोस्"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"अन गर्नुहोस्"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"रद्द गर्नुहोस्"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"पछाडिको क्यामेरा"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"अगाडिको क्यामेरा"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"डिफल्ट क्यामेरा"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"अन्य क्यामेरा"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"अज्ञात क्यामेरा"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"क्यामेरासम्बन्धी उपलब्ध विकल्पहरू"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

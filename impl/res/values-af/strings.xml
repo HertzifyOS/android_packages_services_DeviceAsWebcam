@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Skakel oor na voorste kamera"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Skakel hoë gehalte af"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Skakel hoë gehalte aan"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Hoëgehaltemodus"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Hoëgehaltemodus deaktiveer kragoptimerings om gehalte van die webkamera te verbeter. Die gebruik van hierdie modus kan veroorsaak dat beduidende krag getrek word wat die toestel kan verhit."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"WAARSKUWING:"</u></b>" Langdurige gebruik teen hoë temperature kan \'n nadelige uitwerking hê op die langtermyn batterygesondheid van hierdie toestel."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Moenie weer wys nie"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Erken"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Aktiveer hoë gehalte"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Hoë gehalte deaktiveer kragoptimering om webkameragehalte te verbeter. Die gebruik van hierdie modus kan veroorsaak dat beduidende krag getrek word wat die toestel kan laat warm word.\n\n"<b>"Waarskuwing:"</b>" Langdurige gebruik teen hoë temperature kan ’n nadelige uitwerking hê op die langtermynbatterygesondheid van hierdie toestel."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Moenie weer wys nie"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Aktiveer"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Kanselleer"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Agterste kamera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Voorste kamera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standaardkamera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Ander kamera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Onbekende kamera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Beskikbare kameraopsies"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

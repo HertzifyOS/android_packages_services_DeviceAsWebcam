@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Алдыңғы камераға ауысу"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Жоғары сапаны өшіру"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Жоғары сапаны қосу"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Жоғары сапа режимі"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Жоғары сапа режимі веб-камера сапасын жақсарту үшін қуатты оңтайландыру мүмкіндігін өшіреді. Бұл режимді пайдаланған кезде, қуат көбірек пайдаланылып, құрылғы қызып кетуі мүмкін."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ЕСКЕРТУ:"</u></b>" жоғары температурада ұзақ пайдалану құрылғының батарея күйіне теріс әсер етуі мүмкін."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Қайта көрсетілмесін"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Растау"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Жоғары сапа режимін қосу"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Жоғары сапа режимі веб-камера сапасын жақсарту үшін қуатты оңтайландыру мүмкіндігін өшіреді. Бұл режимді пайдалану қуаттың көп жұмсалуына және құрылғының қызып кетуіне әкелуі мүмкін.\n\n"<b>"Ескерту:"</b>" жоғары температурада ұзақ уақыт пайдалану құрылғы батареясының қызмет ету мерзіміне кері әсерін тигізуі мүмкін."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Қайта көрсетілмесін"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Қосу"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Бас тарту"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Артқы камера"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Алдыңғы камера"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Стандартты камера"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Басқа камера"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Белгісіз камера"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Қолжетімді камера опциялары"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

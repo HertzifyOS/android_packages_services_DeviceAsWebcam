@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Comută la camera foto frontală"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Dezactivează opțiunea Calitate înaltă"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Activează opțiunea Calitate înaltă"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Modul Calitate înaltă"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Modul Calitate înaltă dezactivează optimizările de energie pentru a îmbunătăți calitatea camerei web. Folosirea acestui mod poate consuma semnificativ mai multă energie, lucru care poate încălzi dispozitivul."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"AVERTISMENT:"</u></b>" utilizarea prelungită la temperaturi mari poate avea un efect advers asupra stării pe termen lung a bateriei acestui dispozitiv."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Nu mai afișa"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Accept"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Activează calitatea înaltă"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Calitatea înaltă dezactivează optimizarea de energie pentru a îmbunătăți calitatea camerei web. Folosirea acestui mod poate consuma semnificativ mai multă energie, lucru care poate încălzi dispozitivul.\n\n"<b>"Avertisment:"</b>" utilizarea prelungită la temperaturi mari poate avea un efect advers asupra stării pe termen lung a bateriei acestui dispozitiv."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Nu doresc să se mai afișeze"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Activează"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Anulează"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Camera foto posterioară"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Camera foto frontală"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Cameră foto standard"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Altă cameră foto"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Cameră foto necunoscută"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Opțiuni de cameră disponibile"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

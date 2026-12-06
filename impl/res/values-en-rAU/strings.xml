@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Switch to front camera"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Switch high quality off"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Switch high quality on"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"High-quality mode"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"High-quality mode disables power optimisations to improve webcam quality. Using this mode may cause significant power draw, which can heat up the device."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"WARNING:"</u></b>" Prolonged usage at high temperatures may have an adverse effect on the long-term battery health of this device."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Don\'t show again"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Acknowledge"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Enable high quality"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"High quality disables power optimisation to improve webcam quality. Using this mode may cause significant power draw, which can heat up the device.\n\n"<b>"Warning:"</b>" Prolonged usage at high temperatures may have an adverse effect on the long-term battery health of this device."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Do not show again"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Enable"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Cancel"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Back camera"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Front camera"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Standard camera"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Other camera"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Unknown camera"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Available camera options"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

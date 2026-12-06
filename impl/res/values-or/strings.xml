@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"ସାମ୍ନା କେମେରାକୁ ସୁଇଚ କରନ୍ତୁ"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"ଉଚ୍ଚ ଗୁଣବତ୍ତାକୁ ବନ୍ଦ କରନ୍ତୁ"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"ଉଚ୍ଚ ଗୁଣବତ୍ତାକୁ ଚାଲୁ କରନ୍ତୁ"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"ଉଚ୍ଚ ଗୁଣବତ୍ତା ମୋଡ"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"ୱେବକେମ ଗୁଣବତ୍ତାକୁ ଉନ୍ନତ କରିବା ପାଇଁ ଉଚ୍ଚ ଗୁଣବତ୍ତା ମୋଡ ପାୱାର ଅପ୍ଟିମାଇଜେସନକୁ ଅକ୍ଷମ କରେ। ଏହି ମୋଡ ବ୍ୟବହାର କରିବା ଦ୍ୱାରା ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପାୱାର ଡ୍ର ହୋଇପାରେ ଯାହା ଡିଭାଇସକୁ ଗରମ କରିପାରେ।"</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"ଚେତାବନୀ:"</u></b>" ଉଚ୍ଚ ତାପମାତ୍ରାରେ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ବ୍ୟବହାର ଏହି ଡିଭାଇସର ଦୀର୍ଘକାଳୀନ ବେଟେରୀ ହେଲ୍ଥ ଉପରେ ପ୍ରତିକୂଳ ପ୍ରଭାବ ପକାଇପାରେ।"</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"ପୁଣି ଦେଖାନ୍ତୁ ନାହିଁ"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"ସ୍ୱୀକାର କରନ୍ତୁ"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"ଉଚ୍ଚ ଗୁଣବତ୍ତାକୁ ସକ୍ଷମ କରନ୍ତୁ"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"ୱେବକେମ ଗୁଣବତ୍ତାକୁ ଉନ୍ନତ କରିବା ପାଇଁ ଉଚ୍ଚ ଗୁଣବତ୍ତା ପାୱାର ଅପ୍ଟିମାଇଜେସନକୁ ଅକ୍ଷମ କରେ। ଏହି ମୋଡ ବ୍ୟବହାର କରିବା ଦ୍ୱାରା ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପାୱାର ଡ୍ର ହୋଇପାରେ ଯାହା ଡିଭାଇସକୁ ଗରମ କରିପାରେ।\n\n"<b>"ଚେତାବନୀ:"</b>" ଉଚ୍ଚ ତାପମାତ୍ରାରେ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ବ୍ୟବହାର ଏହି ଡିଭାଇସର ଦୀର୍ଘକାଳୀନ ବେଟେରୀ ହେଲ୍ଥ ଉପରେ ପ୍ରତିକୂଳ ପ୍ରଭାବ ପକାଇପାରେ।"</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"ପୁଣି ଦେଖାନ୍ତୁ ନାହିଁ"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"ସକ୍ଷମ କରନ୍ତୁ"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"ବାତିଲ କରନ୍ତୁ"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"ପଛ କେମେରା"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"ସାମ୍ନା କେମେରା"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"ଷ୍ଟାଣ୍ଡାର୍ଡ କେମେରା"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"ଅନ୍ୟ କେମେରା"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"ଅଜଣା କେମେରା"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"ଉପଲବ୍ଧ କେମେରା ବିକଳ୍ପଗୁଡ଼ିକ"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

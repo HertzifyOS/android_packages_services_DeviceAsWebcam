@@ -25,11 +25,11 @@
     <string name="toggle_camera_button_description_front" msgid="4369291922775514034">"Tumia kamera ya mbele"</string>
     <string name="toggle_high_quality_description_off" msgid="8625616955942340072">"Zima hali ya Ubora wa Juu"</string>
     <string name="toggle_high_quality_description_on" msgid="2927400982468646409">"Washa hali ya Ubora wa Juu"</string>
-    <string name="hq_warning_dialog_title" msgid="2219475457173758785">"Hali ya Ubora wa Juu"</string>
-    <string name="hq_warning_dialog_content_1" msgid="4522581741851657138">"Hali ya Ubora wa Juu huzima kipengele cha kuokoa betri ili kufanya kamera ya wavuti iwe ya ubora wa juu. Ukitumia hali hii, kiasi kikubwa cha chaji kinaweza kutumika na kufanya halijoto ya kifaa kupanda."</string>
-    <string name="hq_warning_dialog_content_2" msgid="3916465225973908142"><b><u>"TAHADHARI:"</u></b>" Ukitumia kifaa chako kikiwa katika halijoto ya kiwango cha juu kwa muda mrefu, huenda hali hiyo ikaathiri muda wa kudumu kwa betri ya kifaa hiki."</string>
-    <string name="hq_warning_dialog_dont_show_again" msgid="7673771228725839758">"Usionyeshe tena"</string>
-    <string name="hq_warning_dialog_button_ack" msgid="613756451667553632">"Thibitisha"</string>
+    <string name="hq_warning_dialog_title" msgid="4245418160623595825">"Washa Ubora wa Juu"</string>
+    <string name="hq_warning_dialog_content_1" msgid="8870189305022522710">"Hali ya ubora wa juu huzima kipengele cha kuokoa betri ili kuimarisha ubora wa kamera ya wavuti. Kutumia hali hii kunaweza kusababisha kiasi kikubwa cha chaji kitumike na kufanya kifaa kiwe na joto zaidi.\n\n"<b>"Tahadhari:"</b>" Kutumia kifaa kikiwa na joto kupita kiasi kwa muda mrefu kunaweza kuathiri vibaya hali ya kudumu kwa betri ya kifaa hiki."</string>
+    <string name="hq_warning_dialog_dont_show_again" msgid="7968921709482933825">"Usionyeshe tena"</string>
+    <string name="hq_warning_dialog_button_enable" msgid="5890505897258617220">"Washa"</string>
+    <string name="hq_warning_dialog_button_cancel" msgid="2950039360439347213">"Acha"</string>
     <string name="list_item_text_back_camera" msgid="3350389854150173621">"Kamera ya nyuma"</string>
     <string name="list_item_text_front_camera" msgid="3031661498601814899">"Kamera ya mbele"</string>
     <string name="list_item_text_standard_camera" msgid="2095831547376259596">"Kamera ya kawaida"</string>
@@ -39,4 +39,5 @@
     <string name="list_item_text_other_camera" msgid="630573588657548196">"Kamera nyingine"</string>
     <string name="list_item_text_unknown_camera" msgid="2974439335941064529">"Kamera isiyojulikana"</string>
     <string name="camera_options_list_description" msgid="8510354071701517452">"Chaguo za kamera zinazopatikana"</string>
+    <string name="zoom_toggle_multiplication_symbol" msgid="2316673421738274435">"×"</string>
 </resources>

@@ -23,7 +23,7 @@
         <activity android:name="com.android.deviceaswebcam.DeviceAsWebcamPreview"
             android:excludeFromRecents="true"
             android:screenOrientation="user"
-            android:configChanges="orientation|screenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|smallestScreenSize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|smallestScreenSize|fontScale|density"
             android:label="@string/app_label"
             android:theme="@style/ActivityTheme"
             android:singleUser="true"
